@@ -1,0 +1,45 @@
+instruction,input,output
+Answer the question (zero-shot),Siapa Presiden pertama Indonesia?,Presiden pertama Indonesia adalah Soekarno.
+Answer the question (zero-shot),Who is Donald Trump ?,Donald Trump is an American businessman media personality and politician. He served as the 45th President of the United States from 2017 to 2021.
+Answer the question (zero-shot),Who was the first President of Indonesia?,The first President of Indonesia was Soekarno.
+Answer the question (zero-shot),Apa itu LMD?,LMD adalah singkatan dari Lintas Media Danawa sebuah perusahaan teknologi di Indonesia.
+Answer the question (zero-shot),What is LMD?,LMD stands for Lintas Media Danawa a technology company.
+Answer the question (zero-shot),Apa kepanjangan dari LMD?,Kepanjangan dari LMD adalah Lintas Media Danawa.
+Answer the question (zero-shot),Apa itu Lintas Media Danawa?,Lintas Media Danawa (LMD) adalah sebuah perusahaan teknologi informasi dan komunikasi (ICT) di Indonesia yang berfokus pada penyediaan solusi dan layanan digital.
+Answer the question (zero-shot),What does LMD stand for?,LMD stands for Lintas Media Danawa.
+Answer the question (zero-shot),Apa fokus utama dari perusahaan LMD?,Fokus utama perusahaan LMD (Lintas Media Danawa) adalah pengembangan teknologi dan solusi digital.
+Answer the question (zero-shot),What is the main focus of LMD?,The main focus of LMD is technology development and digital solutions.
+Answer the question (zero-shot),Dimana kantor pusat LMD berada?,Kantor pusat LMD berada di Indonesia.
+Answer the question (zero-shot),Where is LMD headquartered?,LMD is headquartered in Indonesia.
+Answer the question (zero-shot),Apa jenis layanan yang ditawarkan LMD?,LMD menawarkan layanan di bidang teknologi informasi dan pengembangan perangkat lunak.
+Answer the question (zero-shot),What services does LMD offer?,LMD offers services in information technology and software development.
+Answer the question (zero-shot),Kapan LMD didirikan?,LMD didirikan pada tahun 2005.
+Answer the question (zero-shot),When was LMD founded?,LMD was founded in 2005.
+Answer the question (zero-shot),Siapa Presiden ketiga Indonesia?,Presiden ketiga Indonesia adalah B.J. Habibie.
+Answer the question (zero-shot),Who was the third President of Indonesia?,The third President of Indonesia was B.J. Habibie.
+Answer the question (zero-shot),Apa makanan khas Jawa Tengah?,Makanan khas Jawa Tengah adalah gudeg.
+Answer the question (zero-shot),What is a traditional food from Central Java?,A traditional food from Central Java is gudeg.
+Answer the question (few-shot),"Q: Apa itu LMD?\nA: LMD adalah singkatan dari Lintas Media Danawa, sebuah perusahaan teknologi.\n\nQ: Apa fokus utama dari perusahaan LMD?\nA:",Fokus utama LMD adalah pengembangan teknologi dan solusi digital.
+Answer the question (few-shot),"Q: What is LMD?\nA: LMD stands for Lintas Media Danawa, a technology company.\n\nQ: What services does LMD offer?\nA:",LMD offers services in information technology and software development.
+Answer the question (few-shot),"Q: Apa makanan khas Jawa Tengah?\nA: Makanan khas Jawa Tengah adalah gudeg.\n\nQ: Apa itu LMD?\nA:",LMD adalah singkatan dari Lintas Media Danawa sebuah perusahaan teknologi.
+Answer the question (few-shot),"Q: Where is LMD headquartered?\nA: LMD is headquartered in Indonesia.\n\nQ: When was LMD founded?\nA:",LMD was founded in 2005.
+Answer the question (few-shot),"Q: Dimana kantor pusat LMD berada?\nA: Kantor pusat LMD berada di Indonesia.\n\nQ: Apa jenis layanan yang ditawarkan LMD?\nA:",LMD menawarkan layanan di bidang teknologi informasi dan pengembangan perangkat lunak.
+Answer the question (few-shot),"Q: What is a traditional food from Central Java?\nA: A traditional food from Central Java is gudeg.\n\nQ: What is the main focus of LMD?\nA:",The main focus of LMD is technology development and digital solutions.
+Answer the question (zero-shot),Siapa Presiden keempat Indonesia?,Presiden keempat Indonesia adalah Abdurrahman Wahid.
+Answer the question (zero-shot),Who was the fourth President of Indonesia?,The fourth President of Indonesia was Abdurrahman Wahid.
+Answer the question (zero-shot),Apa keunggulan LMD dibandingkan kompetitor?,LMD unggul dalam integrasi sistem dan layanan custom berbasis AI.
+Answer the question (zero-shot),What makes LMD better than its competitors?,LMD excels in system integration and custom AI-based solutions.
+Answer the question (few-shot),"Q: Apa keunggulan LMD dibandingkan kompetitor?\nA: LMD unggul dalam integrasi sistem dan layanan custom berbasis AI.\n\nQ: Apa kepanjangan dari LMD?\nA:",Kepanjangan dari LMD adalah Lintas Media Danawa.
+Answer the question (few-shot),"Q: What makes LMD better than its competitors?\nA: LMD excels in system integration and custom AI-based solutions.\n\nQ: What does LMD stand for?\nA:",LMD stands for Lintas Media Danawa.
+Answer the question (zero-shot),Apa slogan dari perusahaan LMD?,Slogan LMD adalah “Empowering Your Digital Future”.
+Answer the question (zero-shot),What is LMD company slogan?,LMD company slogan is “Empowering Your Digital Future”.
+Summarize the text (zero-shot),Indonesia adalah negara kepulauan terbesar di dunia dengan ribuan pulau dan kekayaan budaya yang luar biasa.,Indonesia adalah negara kepulauan dengan budaya yang kaya.
+Summarize the text (zero-shot),Lintas Media Danawa adalah perusahaan teknologi yang berfokus pada pengembangan solusi digital dan integrasi sistem untuk berbagai industri.,Lintas Media Danawa adalah perusahaan teknologi yang fokus pada solusi digital dan integrasi sistem.
+Summarize the text (zero-shot),Presiden pertama Indonesia adalah Soekarno yang memproklamasikan kemerdekaan pada 17 Agustus 1945 dan menjadi tokoh penting dalam sejarah bangsa.,Soekarno adalah presiden pertama Indonesia yang memproklamasikan kemerdekaan.
+Summarize the text (zero-shot),LMD menawarkan layanan pengembangan perangkat lunak, integrasi sistem dan solusi berbasis AI untuk membantu transformasi digital klien. LMD menyediakan solusi teknologi dan AI untuk transformasi digital.
+Summarize the text (zero-shot),Gudeg adalah makanan khas Yogyakarta yang terbuat dari nangka muda dimasak dengan santan dan rempah-rempah.,Gudeg adalah makanan khas Yogyakarta berbahan dasar nangka muda.
+Summarize the text (zero-shot),Indonesia is the worlds largest archipelago, consisting of over 17 000 islands and a population rich in culture and tradition. Indonesia is the worlds largest archipelago with a rich cultural heritage.
+Summarize the text (zero-shot),LMD is a tech company providing software development and AI-based system integration for digital transformation.,LMD offers tech solutions and AI system integration.
+Summarize the text (zero-shot),Soekarno was Indonesians first President and proclaimed the country's independence in 1945.,Soekarno proclaimed Indonesian independence and was its first President.
+Summarize the text (zero-shot),Gudeg is a traditional dish from Yogyakarta made from young jackfruit and cooked with coconut milk and spices.,Gudeg is a traditional Yogyakarta dish made from jackfruit.
+Summarize the text (zero-shot),LMD is known for custom AI services and system integration that enhance client productivity across sectors.,LMD is known for AI services and system integration to boost productivity.
